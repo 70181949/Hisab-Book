@@ -1,4 +1,4 @@
-# Hisab Book – Shop Management & Khata System
+# Hisab Book
 
 ## 1. Project Introduction
 
