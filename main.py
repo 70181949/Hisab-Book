@@ -1,19 +1,3 @@
-"""
-HISAB BOOK - Beginner-friendly Python + Tkinter project
-Storage: local JSON file (NOT a database)
-Run: python hisab_book.py
-
-This is a single-computer classroom prototype. It includes:
-- Registration/login
-- Shop profile
-- Product/category and stock management
-- Billing for temporary/permanent customers
-- Customer khata and payment history
-- Pending-payment reminders
-- Daily report and estimated profit
-- Stack-based undo for stock adjustments
-- Queue-based pending reminder processing
-"""
 
 import json
 import os
